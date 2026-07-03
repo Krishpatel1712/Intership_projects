@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top text-light">
+        <div class="container-fluid" style="margin-left: 200px;">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup" style="margin-left: 800px;">
+                <div class="navbar-nav">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    <a class="nav-link" href="#">Features</a>
+                    <a class="nav-link" href="#">Pricing</a>
+                    <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="d-block w-100" alt="..."
+                    style="height: 500px;">
+                <div class="carousel-caption d-none d-md-block"
+                    style=" margin: 0px 0px 150px 0px; border: 10px solid  black; ">
+                    <h5>First slide label</h5>
+                    <p>Some representative placeholder content for the first slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="d-block w-100" alt="..."
+                    style="height: 500px;">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Second slide label</h5>
+                    <p>Some representative placeholder content for the second slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="d-block w-100" alt="..."
+                    style="height: 500px;">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Third slide label</h5>
+                    <p>Some representative placeholder content for the third slide.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div>
+        <div class="text-center" style="font-size: 30px; margin: 50px;">
+            <h1><u>About Us</u></h1>
+        </div>
+        <div class="container d-flex justify-content-around" style="margin-bottom: 30px;">
+            <div class="" style="padding:50px 150px 80px 100px">
+                <div class="card-body">
+                    <h5 class="card-title">Card title</h5>
+                    <p class="card-text">This is a wider card with supporting text below as a natural lead-in to
+                        additional
+                        content. This content is a little bit longer.</p>
+                    <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+                </div>
+                <div class="d-flex justify-content-between" style="font-size: 30px; padding-top: 20px;">
+                    <i class="fa-regular fa-house">
+                        <p style="margin-top: 10px; font-size: 20px;"> One</p>
+                    </i>
+                    <i class="fa-regular fa-house">
+                        <p style="margin-top: 10px; font-size: 20px;">Two</p>
+                    </i>
+                    <i class="fa-regular fa-house">
+                        <p style="margin-top: 10px; font-size: 20px;">Three</p>
+                    </i>
+                </div>
+            </div>
+            <div>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/bie5ysSHjKA?si=eeJso4W2pza-sNF0"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="text-center bg-danger">
+        <div class="text-center" style="font-size: 30px; margin: 50px;">
+            <h1><u>About Us</u></h1>
+        </div>
+
+        <div class=" row text-center">
+            <div class="row row-cols-1 row-cols-md-3 g-4 ">
+                <div class="col">
+                    <div class="card h-100">
+                        <i class="fa-solid fa-user col-md-4 d-flex justify-content-center"
+                            style="font-size: 30px; margin: 10px 0px 0px 220px;"></i>
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">This is a longer card with supporting text below as a natural lead-in
+                                to
+                                additional content. This content is a little bit longer.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 d-flex justify-content-center">
+                        <i class="fa-solid fa-user" style="font-size: 30px; margin: 10px 0px 0px 220px;"></i>
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">This is a short card.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <i class="fa-solid fa-user d-flex justify-content-center"
+                            style="font-size: 30px; margin: 10px 0px 0px 220px;"></i>
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">This is a longer card with supporting text below as a natural lead-in
+                                to
+                                additional content.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-around row row-cols-1 row-cols-md-3 g-4"
+                style="margin-top: 20px; margin-bottom: 30px;">
+                <div class="col">
+                    <div class="card h-100">
+                        <i class="fa-solid fa-user d-flex justify-content-center"
+                            style="font-size: 30px; margin: 10px 0px 0px 220px;"></i>
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">This is a longer card with supporting text below as a natural lead-in
+                                to
+                                additional content. This content is a little bit longer.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <i class="fa-solid fa-user d-flex justify-content-center"
+                            style="font-size: 30px; margin: 10px 0px 0px 220px;"></i>
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">This is a longer card with supporting text below as a natural lead-in
+                                to
+                                additional content. This content is a little bit longer.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col text-center ">
+                    <div class="card h-100">
+                        <i class="fa-solid fa-user d-flex justify-content-center"
+                            style="font-size: 30px; margin: 10px 0px 0px 220px;"></i>
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">This is a longer card with supporting text below as a natural lead-in
+                                to
+                                additional content. This content is a little bit longer.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container text-center" style="margin-bottom: 20px;">
+        <div class="text-center" style="font-size: 30px; margin: 50px;">
+            <h1><u>About Us</u></h1>
+        </div>
+
+        <div class=" container d-flex justify-content-around">
+            <div class="">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="card-img-top" alt="..."
+                    style=" height:300px; width:400px;padding: 0px 5px 10px 0px;">
+
+            </div>
+            <div class="">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="card-img-top" alt="..."
+                    style=" height:300px; width:400px;padding: 0px 10px 10px 10px;">
+
+            </div>
+            <div class="">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="card-img-top" alt="..."
+                    style=" height:300px; width:400px; padding: 0px 10px 10px 0px;">
+
+            </div>
+        </div>
+
+        <div class=" container d-flex justify-content-around">
+            <div class="">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="card-img-top" alt="..."
+                    style=" height:300px; width:400px;padding: 0px 5px 10px 0px;">
+
+            </div>
+            <div class="">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="card-img-top" alt="..."
+                    style=" height:300px; width:400px;padding: 0px 10px 10px 10px;">
+
+            </div>
+            <div class="">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="card-img-top" alt="..."
+                    style=" height:300px; width:400px; padding: 0px 10px 10px 0px;">
+
+            </div>
+        </div>
+
+        <div class=" container d-flex justify-content-around">
+            <div class="">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="card-img-top" alt="..."
+                    style=" height:300px; width:400px;padding: 0px 5px 10px 0px;">
+
+            </div>
+            <div class="">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="card-img-top" alt="..."
+                    style=" height:300px; width:400px;padding: 0px 10px 10px 10px;">
+
+            </div>
+            <div class="">
+                <img src="https://iso.500px.com/wp-content/uploads/2015/12/top.jpg" class="card-img-top" alt="..."
+                    style=" height:300px; width:400px; padding: 0px 10px 10px 0px;">
+
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-danger">
+        <div class="text-center" style="font-size: 30px; margin: 50px;">
+            <h1><u>Gallery</u></h1>
+        </div>
+        <div class="row row-cols-1 row-cols-md-4 g-4" style="padding: 20px 10px 20px 10px;">
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://t3.ftcdn.net/jpg/07/14/88/18/360_F_714881887_ANdYRvvbEKIzS4MNdTJTi0WS5xbOQTbx.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://t3.ftcdn.net/jpg/07/14/88/18/360_F_714881887_ANdYRvvbEKIzS4MNdTJTi0WS5xbOQTbx.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">This is a short card.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://t3.ftcdn.net/jpg/07/14/88/18/360_F_714881887_ANdYRvvbEKIzS4MNdTJTi0WS5xbOQTbx.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="https://t3.ftcdn.net/jpg/07/14/88/18/360_F_714881887_ANdYRvvbEKIzS4MNdTJTi0WS5xbOQTbx.jpg"
+                        class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div>
+        <div class="text-center" style="font-size: 30px; margin: 50px;">
+            <h1><u>Contact Us</u></h1>
+        </div>
+
+        <div class="container d-flex justify-content-around" style="margin-bottom: 20px;">
+
+            <div class="" style="  width: 800px; margin-left: 60px;">
+                <div class="input-group mb-3">
+                    <div class="form-floating">
+                        <input type="text" class="form-control" id="floatingInputGroup1" placeholder="Username">
+                        <label for="floatingInputGroup1">Username</label>
+                    </div>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                    <label for="floatingInput">Email address</label>
+                </div>
+                <div class="form-floating">
+                    <input type="tel" class="form-control" id="floatingInput" placeholder="Phone Number">
+                    <label for="floatingInput">Phone Number</label>
+                </div>
+
+            </div>
+            <div class="" style="padding: 0px 0px 30px 30px; font-size: large; height: 200px; width: 900px;">
+                <div class="form-floating">
+                    <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+                        style="height: 100px"></textarea>
+                    <label for="floatingTextarea2">Comments</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About MOSC</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8f9fa;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(85, 107, 47, .85), rgba(85, 107, 47, .85)),
+                url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3');
+            background-size: cover;
+            background-position: center;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            color: #fff;
+        }
+
+        .section-title {
+            color: #556B2F;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .icon-box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: .4s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+        }
+
+        .icon-box:hover {
+            transform: translateY(-10px);
+        }
+
+        .icon-box i {
+            font-size: 40px;
+            color: #556B2F;
+        }
+
+        .counter-card {
+            background: #556B2F;
+            color: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .team-card {
+            border: none;
+            overflow: hidden;
+            border-radius: 15px;
+            transition: .4s;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .team-card img {
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .cta {
+            background: #556B2F;
+            color: #fff;
+            padding: 80px 0;
+        }
+
+        /* navbar*/
+        .custom-navbar {
+            background: #ffffff;
+            padding: 15px 0;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .navbar-brand {
+            color: #556B2F !important;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+            margin: 0 10px;
+            position: relative;
+            transition: .3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #556B2F !important;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0;
+            height: 2px;
+            background: #556B2F;
+            transition: .3s;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .icon-btn {
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 50%;
+            background: #f5f5f5;
+            font-size: 18px;
+            transition: .3s;
+        }
+
+        .icon-btn:hover {
+            background: #556B2F;
+            color: #fff;
+        }
+
+        .notification-badge {
+            position: absolute;
+            top: -5px;
+            right: -2px;
+            width: 18px;
+            height: 18px;
+            background: #dc3545;
+            color: white;
+            border-radius: 50%;
+            font-size: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+
+        /* footer */
+
+
+        .footer-section {
+            background: #1f2937;
+            color: white;
+            padding: 70px 0 20px;
+        }
+
+        .footer-logo {
+            color: #ffffff;
+            font-size: 34px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .footer-text {
+            color: #d1d5db;
+            line-height: 1.8;
+        }
+
+        .footer-title {
+            color: #ffffff;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #d1d5db;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #84cc16;
+            padding-left: 5px;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            text-decoration: none;
+            margin-right: 10px;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            background: #84cc16;
+            transform: translateY(-5px);
+        }
+
+        .footer-line {
+            border-color: rgba(255, 255, 255, 0.15);
+            margin: 40px 0 20px;
+        }
+
+        .copyright {
+            color: #9ca3af;
+            margin-bottom: 0;
+        }
+
+        .footer-bottom-link {
+            color: #9ca3af;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        .footer-bottom-link:hover {
+            color: #84cc16;
+        }
+
+        .banner-section {
+            background: url(https://img.magnific.com/free-photo/blurry-supermarket-aisles_23-2151945659.jpg?semt=ais_hybrid&w=740&q=80);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold fs-3" href="#">
+                MOSC
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+                <i class="bi bi-list fs-2"></i>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="http://127.0.0.1:5501/Project_2/Home_page.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://127.0.0.1:5501/Project_2/shop_page.html#">
+                            Shop
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Categories
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://127.0.0.1:5501/Project_2/Creators_page.html">
+                            Creators
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://127.0.0.1:5501/Project_2/About_page.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://127.0.0.1:5501/Project_2/Contact_page.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Right Side -->
+                <div class="d-flex align-items-center gap-3">
+
+                    <!-- Search -->
+                    <button class="icon-btn">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                    <!-- Wishlist -->
+                    <button class="icon-btn position-relative">
+                        <i class="bi bi-heart"></i>
+
+                        <span class="notification-badge">
+                            2
+                        </span>
+                    </button>
+
+                    <!-- Cart -->
+                    <button class="icon-btn position-relative">
+                        <i class="bi bi-cart3"></i>
+
+                        <span class="notification-badge">
+                            5
+                        </span>
+                    </button>
+
+                    <!-- Login -->
+                    <a href="#" class="btn btn-success rounded-pill px-4">
+                        Login
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+
+
+    <!-- Hero Section -->
+    <section class="hero text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">About MOSC</h1>
+            <p class="lead mt-3">
+                Marketplace of Something Creative – Connecting Creative Minds with the World.
+            </p>
+
+            <div class="mt-4">
+                <a href="#" class="btn btn-warning btn-lg me-2">
+                    Explore Marketplace
+                </a>
+
+                <a href="#" class="btn btn-light btn-lg">
+                    Become a Creator
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952"
+                        class="img-fluid rounded-4 shadow">
+                </div>
+
+                <div class="col-lg-6">
+                    <h2 class="section-title">Our Story</h2>
+
+                    <p>
+                        MOSC was created to empower artists, designers,
+                        makers, and creative entrepreneurs. Our platform
+                        helps creators showcase their talent and sell unique,
+                        personalized products directly to customers.
+                    </p>
+
+                    <p>
+                        We believe creativity deserves recognition,
+                        opportunity, and a global audience.
+                    </p>
+
+                    <a href="#" class="btn btn-success">
+                        Learn More
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Vision -->
+    <section class="py-5 bg-white">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">Mission & Vision</h2>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="icon-box">
+                        <i class="bi bi-bullseye"></i>
+                        <h4 class="mt-3">Mission</h4>
+                        <p>
+                            Help creators turn creativity into sustainable income.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="icon-box">
+                        <i class="bi bi-eye"></i>
+                        <h4 class="mt-3">Vision</h4>
+                        <p>
+                            Become the world's leading marketplace for creative products.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="icon-box">
+                        <i class="bi bi-heart"></i>
+                        <h4 class="mt-3">Values</h4>
+                        <p>
+                            Creativity, trust, quality, and customer satisfaction.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">Why Choose MOSC?</h2>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="icon-box">
+                        <i class="bi bi-palette"></i>
+                        <h5>Creative Products</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="icon-box">
+                        <i class="bi bi-person-heart"></i>
+                        <h5>Direct Creator Access</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="icon-box">
+                        <i class="bi bi-stars"></i>
+                        <h5>Personalized Orders</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="icon-box">
+                        <i class="bi bi-shield-check"></i>
+                        <h5>Secure Payments</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="icon-box">
+                        <i class="bi bi-patch-check"></i>
+                        <h5>Quality Assured</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="icon-box">
+                        <i class="bi bi-truck"></i>
+                        <h5>Fast Delivery</h5>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="py-5 bg-light">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-3">
+                    <div class="counter-card">
+                        <h2>5000+</h2>
+                        <p>Creators</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="counter-card">
+                        <h2>25000+</h2>
+                        <p>Products</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="counter-card">
+                        <h2>100K+</h2>
+                        <p>Customers</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="counter-card">
+                        <h2>50+</h2>
+                        <p>Cities</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">Meet Our Team</h2>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card team-card shadow">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e" class="card-img-top">
+                        <div class="card-body text-center">
+                            <h5>John Smith</h5>
+                            <p>Founder & CEO</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card team-card shadow">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330" class="card-img-top">
+                        <div class="card-body text-center">
+                            <h5>Sarah Johnson</h5>
+                            <p>Creative Director</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card team-card shadow">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d" class="card-img-top">
+                        <div class="card-body text-center">
+                            <h5>Michael Brown</h5>
+                            <p>Marketing Head</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta text-center">
+        <div class="container">
+
+            <h2 class="fw-bold">
+                Turn Your Creativity Into Income
+            </h2>
+
+            <p class="lead mt-3">
+                Join thousands of creators already selling on MOSC.
+            </p>
+
+            <a href="#" class="btn btn-warning btn-lg mt-3">
+                Become a Creator
+            </a>
+
+        </div>
+    </section>
+
+   
+    <div>
+
+
+        <footer class="footer-section">
+
+            <div class="container">
+
+                <div class="row gy-4">
+
+
+
+                    <div class="col-lg-4 col-md-6">
+
+                        <h2 class="footer-logo">
+                            MOSC
+                        </h2>
+
+                        <p class="footer-text">
+                            Marketplace Of Something Creative. Discover unique handmade
+                            gifts, personalized products, and talented local creators
+                            all in one place.
+                        </p>
+
+                        <div class="social-icons">
+
+                            <a href="#">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="col-lg-2 col-md-6">
+
+                        <h5 class="footer-title">
+                            Company
+                        </h5>
+
+                        <ul class="footer-links">
+
+                            <li><a href="#">About</a></li>
+
+                            <li><a href="#">Blog</a></li>
+
+                            <li><a href="#">Careers</a></li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <h5 class="footer-title">
+                            Support
+                        </h5>
+
+                        <ul class="footer-links">
+
+                            <li><a href="#">Help Center</a></li>
+
+                            <li><a href="#">Contact</a></li>
+
+                            <li><a href="#">FAQs</a></li>
+
+                        </ul>
+
+                    </div>
+
+
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <h5 class="footer-title">
+                            Legal
+                        </h5>
+
+                        <ul class="footer-links">
+
+                            <li><a href="#">Privacy Policy</a></li>
+
+                            <li><a href="#">Terms & Conditions</a></li>
+
+                            <li><a href="#">Refund Policy</a></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <hr class="footer-line">
+
+                <div class="row align-items-center">
+
+                    <div class="col-md-6">
+
+                        <p class="copyright">
+                            © 2026 MOSC. All Rights Reserved.
+                        </p>
+
+                    </div>
+
+                    <div class="col-md-6 text-md-end">
+
+                        <a href="#" class="footer-bottom-link">
+                            Privacy
+                        </a>
+
+                        <a href="#" class="footer-bottom-link">
+                            Terms
+                        </a>
+
+                        <a href="#" class="footer-bottom-link">
+                            Cookies
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </footer>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

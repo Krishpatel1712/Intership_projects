@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiPro - Professional Services</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .navbar {
+            background: #0d1b2a;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, .6),
+                    rgba(0, 0, 0, .6)),
+                url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            font-weight: 700;
+        }
+
+        .section-title {
+            font-weight: 700;
+            color: #0d1b2a;
+            margin-bottom: 20px;
+        }
+
+        .service-card {
+            transition: .4s;
+            border: none;
+            box-shadow: 0 0 20px rgba(0, 0, 0, .1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .portfolio img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .counter {
+            background: #0d1b2a;
+            color: white;
+        }
+
+        .footer {
+            background: #111827;
+            color: white;
+        }
+
+        .footer a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                Multi Pro
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'home'%}">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'about'%}">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'services'%}">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'portfolio'%}">Portfolio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'contact'%}">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-lg-7">
+
+                    <h1>
+                        Professional Solutions For Your Business
+                    </h1>
+
+                    <p class="lead mt-3">
+                        We provide innovative digital solutions,
+                        business consulting, web development,
+                        branding, and marketing services.
+                    </p>
+
+                    <a href="#" class="btn btn-primary btn-lg me-2">
+                        Get Started
+                    </a>
+
+                    <a href="#" class="btn btn-outline-light btn-lg">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+
+    <section class="py-5">
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" class="img-fluid rounded">
+                </div>
+
+                <div class="col-lg-6">
+
+                    <h2 class="section-title">
+                        About MultiPro
+                    </h2>
+
+                    <p>
+                        MultiPro is a professional service company dedicated to helping businesses grow through
+                        technology, innovation, and strategic planning.
+                    </p>
+
+                    <p>
+                        Our team delivers high-quality solutions in web development, digital marketing, branding, and
+                        business consulting.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+
+    <section class="py-5 bg-light">
+
+        <div class="container">
+
+            <h2 class="text-center section-title">
+                Our Services
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card service-card p-4 text-center">
+                        <i class="fas fa-laptop-code fa-3x text-primary"></i>
+                        <h4 class="mt-3">Web Development</h4>
+                        <p>Modern websites and web applications.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card service-card p-4 text-center">
+                        <i class="fas fa-chart-line fa-3x text-success"></i>
+                        <h4 class="mt-3">Digital Marketing</h4>
+                        <p>Increase visibility and grow customers.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card service-card p-4 text-center">
+                        <i class="fas fa-briefcase fa-3x text-danger"></i>
+                        <h4 class="mt-3">Business Consulting</h4>
+                        <p>Expert advice for business growth.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row g-4" style="padding-top: 20px;">
+
+                <div class="col-md-4">
+                    <div class="card service-card p-4 text-center">
+                        <i class="fas fa-laptop-code fa-3x text-primary"></i>
+                        <h4 class="mt-3">Web Development</h4>
+                        <p>Modern websites and web applications.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card service-card p-4 text-center">
+                        <i class="fas fa-chart-line fa-3x text-success"></i>
+                        <h4 class="mt-3">Digital Marketing</h4>
+                        <p>Increase visibility and grow customers.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card service-card p-4 text-center">
+                        <i class="fas fa-briefcase fa-3x text-danger"></i>
+                        <h4 class="mt-3">Business Consulting</h4>
+                        <p>Expert advice for business growth.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+
+    <section class="py-5 portfolio">
+
+        <div class="container">
+
+            <h2 class="text-center section-title">
+                Our Portfolio
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f" class="img-fluid rounded">
+                </div>
+
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978" class="img-fluid rounded">
+                </div>
+
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2" class="img-fluid rounded">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Counter -->
+
+    <section class="counter py-5">
+
+        <div class="container">
+
+            <div class="row text-center">
+
+                <div class="col-md-3">
+                    <h2>500+</h2>
+                    <p>Projects</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h2>300+</h2>
+                    <p>Clients</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h2>50+</h2>
+                    <p>Experts</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h2>10+</h2>
+                    <p>Years Experience</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Testimonials -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="text-center section-title">
+                Client Testimonials
+            </h2>
+
+            <div class="row">
+
+                <div class="col-md-6">
+                    <div class="card p-4">
+                        <p>
+                            "Excellent service and outstanding support."
+                        </p>
+                        <h6>- John Smith</h6>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card p-4">
+                        <p>
+                            "Highly professional team with great results."
+                        </p>
+                        <h6>- Sarah Wilson</h6>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="bg-primary text-white py-5">
+
+        <div class="container text-center">
+
+            <h2>
+                Ready To Grow Your Business?
+            </h2>
+
+            <p>
+                Let's work together to build something amazing.
+            </p>
+
+            <a href="#" class="btn btn-light btn-lg">
+                Contact Us
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section class="bg-body-secondary py-5">
+        <div class="container text-center">
+
+            <h2>Subscribe Newsletter</h2>
+
+            <form class="row justify-content-center mt-4">
+
+                <div class="col-md-6">
+                    <input type="email" class="form-control" placeholder="Enter Email">
+                </div>
+
+                <div class="col-md-2">
+                    <button class="btn btn-primary w-100">
+                        Subscribe
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+
+    <!-- Footer Start -->
+    <footer class="bg-dark text-light pt-5 pb-3">
+        <div class="container">
+
+            <div class="row">
+
+                <!-- Company Info -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h2 class="fw-bold text-warning">
+                        MultiPro
+                    </h2>
+
+                    <p class="mt-3">
+                        MultiPro provides professional business solutions,
+                        web development, digital marketing, consulting,
+                        and technology services to help businesses grow.
+                    </p>
+
+                    <div class="mt-4">
+                        <a href="#" class="text-light me-3 fs-5">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" class="text-light me-3 fs-5">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#" class="text-light me-3 fs-5">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#" class="text-light fs-5">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="text-warning mb-4">
+                        Quick Links
+                    </h5>
+
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="text-light text-decoration-none">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#" class="text-light text-decoration-none">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#" class="text-light text-decoration-none">
+                                Services
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#" class="text-light text-decoration-none">
+                                Portfolio
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="text-light text-decoration-none">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="text-warning mb-4">
+                        Our Services
+                    </h5>
+
+                    <ul class="list-unstyled">
+                        <li class="mb-2">Web Development</li>
+                        <li class="mb-2">Digital Marketing</li>
+                        <li class="mb-2">Business Consulting</li>
+                        <li class="mb-2">UI/UX Design</li>
+                        <li>SEO Optimization</li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="text-warning mb-4">
+                        Contact Info
+                    </h5>
+
+                    <p>
+                        <i class="fas fa-map-marker-alt me-2 text-warning"></i>
+                        Ahmedabad, Gujarat, India
+                    </p>
+
+                    <p>
+                        <i class="fas fa-phone-alt me-2 text-warning"></i>
+                        +91 98765 43210
+                    </p>
+
+                    <p>
+                        <i class="fas fa-envelope me-2 text-warning"></i>
+                        info@multipro.com
+                    </p>
+
+                    <p>
+                        <i class="fas fa-clock me-2 text-warning"></i>
+                        Mon - Sat : 9:00 AM - 6:00 PM
+                    </p>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <!-- Bottom Footer -->
+            <div class="row align-items-center">
+
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">
+                        © 2026 MultiPro. All Rights Reserved.
+                    </p>
+                </div>
+
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-light text-decoration-none me-3">
+                        Privacy Policy
+                    </a>
+
+                    <a href="#" class="text-light text-decoration-none me-3">
+                        Terms & Conditions
+                    </a>
+
+                    <a href="#" class="text-light text-decoration-none">
+                        Support
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Footer End -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

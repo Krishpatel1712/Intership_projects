@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+    <style>
+        /* CSS Code */
+        .card1-title {
+            transition: all 0.3s ease;
+            /* Smooth effect ke liye */
+        }
+
+        /* Hover state */
+        .card1-title:hover {
+            background-color: #d64141 !important;
+            /* Bootstrap Primary Color */
+            color: white;
+            transform: translateY(-5px);
+            /* Card thoda upar uthega */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            /* Shadow aayegi */
+        }
+
+        .card1-footer {
+            transition: all 0.3s ease;
+            /* Smooth effect ke liye */
+        }
+
+        /* Hover state */
+        .card1-footer:hover {
+            background-color: #d64141 !important;
+            /* Bootstrap Primary Color */
+            color: white;
+            transform: translateY(-5px);
+            /* Card thoda upar uthega */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            /* Shadow aayegi */
+        }
+
+        .fa-brands {
+            transition: all 0.3s ease;
+            /* Smooth effect ke liye */
+        }
+
+        /* Hover state */
+        .fa-brands:hover {
+            background-color: #d64141 !important;
+            /* Bootstrap Primary Color */
+            color: white;
+            transform: translateY(-5px);
+            /* Card thoda upar uthega */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            /* Shadow aayegi */
+        }
+
+        .icon-box {
+            transition: all 0.3s ease;
+            /* Smooth effect ke liye */
+        }
+
+        /* Hover state */
+        .icon-box:hover {
+            background-color: #d64141 !important;
+            /* Bootstrap Primary Color */
+            color: white;
+            transform: translateY(-5px);
+            /* Card thoda upar uthega */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            /* Shadow aayegi */
+        }
+
+        .card-img {
+            transition: all 0.3s ease;
+            /* Smooth effect ke liye */
+        }
+
+        /* Hover state */
+        .card-img:hover {
+            background-color: #ffffff !important;
+            /* Bootstrap Primary Color */
+            color: white;
+            transform: translateY(-5px);
+            /* Card thoda upar uthega */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            /* Shadow aayegi */
+        }
+
+        .card-box {
+            transition: all 0.3s ease;
+            /* Smooth effect ke liye */
+        }
+
+        /* Hover state */
+        .card-box:hover {
+            background-color: #ffffff00 !important;
+            /* Bootstrap Primary Color */
+            color: rgb(255, 255, 255);
+            transform: translateY(-5px);
+            /* Card thoda upar uthega */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.279);
+            /* Shadow aayegi */
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+            /* Smooth effect ke liye */
+        }
+
+        /* Hover state */
+        .nav-link:hover {
+            background-color: #ffffff71 !important;
+            /* Bootstrap Primary Color */
+            color: rgba(255, 255, 255, 0.193);
+            transform: translateY(-5px);
+            /* Card thoda upar uthega */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.556);
+            border-radius: 20px;
+            /* Shadow aayegi */
+        }
+    </style>
+
+
+</head>
+
+<body style="font-family: sans-serif;">
+    <nav class="navbar navbar-expand-lg bg-body-secondary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" style="margin-left: 200px;"> <i class="fa-solid fa-graduation-cap"></i>
+                Education</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto text-center" style="margin-right: 300px;">
+                    <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5501/Project_1/Home_page.html"
+                        style="padding:5px 20px 5px 20px;">Home</a>
+                    <a class="nav-link active" aria-current="page"
+                        href="http://127.0.0.1:5501/Project_1/About_page.html" style="padding:5px 20px 5px 20px;">About
+                        Us</a>
+                    <a class="nav-link active" aria-current="page"
+                        href="http://127.0.0.1:5501/Project_1/Course_page.html"
+                        style="padding:5px 20px 5px 20px;">Courses</a>
+                    <a class="nav-link active" aria-current="page" href="#"
+                        style="padding:5px 20px 5px 20px;">Services</a>
+                    <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5501/Project_1/Team_page.html"
+                        style="padding:5px 20px 5px 20px;">Team</a>
+                    <a class="nav-link active" aria-current="page"
+                        href="http://127.0.0.1:5501/Project_1/Contact_page.html"
+                        style="padding:5px 20px 5px 20px;">Contact
+                        Us</a>
+                </div>
+            </div>
+            <div style="padding-right:20px;">
+                <button type="button" class=" btn">Sign In</button>
+                <button type="button" class="btn btn-outline-primary">Sign Up</button>
+
+            </div>
+        </div>
+    </nav>
+
+    <div style="background:linear-gradient(to right,rgba(81, 81, 205, 0.619),rgba(200, 73, 73, 0.663));">
+        <img src="https://themewagon.github.io/eduleb/assets/img/bg/section-top.jpg" class="w-100" alt="" style="
+            height: 400px;">
+        <h1 style="position: absolute; top:30%;left: 43%; font-family: sans-serif;"><b>All Course</b></h1>
+        <div style="position:absolute;top: 38%;left: 45%;">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="http://127.0.0.1:5501/Project_1/Home_page.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Course</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <div class="bg-body-tertiary">
+        <div class="container ">
+
+            <div class="" style="padding: 70px 0px 20px 0px;">
+                <div>
+                    <div class="card-group">
+                        <div class="card shadow p-3 mb-5 bg-body-tertiary rounded border-0"
+                            style="margin: 0px 25px 0px 0px;">
+                            <img src="	https://themewagon.github.io/eduleb/assets/img/course/1.png" class="card-img-top"
+                                alt="...">
+                            <div class="card1-title bg-primary text-center text-white"
+                                style=" height:30px; width: 130px; position: absolute; bottom: 70%; left:-5%; transform: rotate(-90deg); border-radius: 20px;">
+                                <h5>Education</h5>
+                            </div>
+                            <div class="card-body text-center" style="padding: 30px 20px 0px 20px;">
+                                <div class="d-flex" style="gap:5px;display: flex;justify-content: center;">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <p class="card-text" style="padding-top: 20px;">This is a wider card with supporting
+                                    text below as a natural
+                                    lead-in to
+                                    additional content. This content is a little bit longer.</p>
+                                <p class="card-text">
+                                <div class="d-flex"
+                                    style="gap: 10px; display: flex;justify-content: center; padding: 20px 0px 0px 0px;">
+                                    <i class="fa-solid fa-book" style="padding:5px 0px 0px 0px;"></i>
+                                    <p><u>12 Course</u></p>
+                                    <i class="fa-regular fa-clock" style="padding: 5px 0px 0px 0px;"></i>
+                                    <p><u> 2 Hrs 32 Min</u></p>
+                                </div>
+                            </div>
+                            <hr style="color: black;">
+                            <div class="card1-footer text-center"
+                                style=" padding: 10px 0px 10px 0px; height: 50px; border-radius: 20px;">
+
+                                <div class=" bg-transparent">Course Fee - 99$</div>
+                            </div>
+                        </div>
+                        <div class="card shadow p-3 mb-5 bg-body-tertiary rounded border-0"
+                            style="margin: 0px 25px 20px 0px;">
+                            <img src="	https://themewagon.github.io/eduleb/assets/img/course/1.png" class="card-img-top"
+                                alt="...">
+                            <div class="card1-title bg-primary text-center text-white"
+                                style=" height:30px; width: 130px; position: absolute; bottom: 70%; left:-5%; transform: rotate(-90deg); border-radius: 20px;">
+                                <h5>Education</h5>
+                            </div>
+                            <div class="card-body text-center" style="padding: 30px 20px 0px 20px;">
+                                <div class="d-flex" style="gap:5px;display: flex;justify-content: center;">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <p class="card-text" style="padding-top: 20px;">This is a wider card with supporting
+                                    text below as a natural
+                                    lead-in to
+                                    additional content. This content is a little bit longer.</p>
+                                <p class="card-text">
+                                <div class="d-flex"
+                                    style="gap: 10px; display: flex;justify-content: center; padding: 20px 0px 0px 0px;">
+                                    <i class="fa-solid fa-book" style="padding:5px 0px 0px 0px;"></i>
+                                    <p><u>12 Course</u></p>
+                                    <i class="fa-regular fa-clock" style="padding: 5px 0px 0px 0px;"></i>
+                                    <p><u> 2 Hrs 32 Min</u></p>
+                                </div>
+                            </div>
+                            <hr style="color: black;">
+                            <div class="card1-footer text-center"
+                                style=" padding: 10px 0px 10px 0px; height: 50px; border-radius: 20px;">
+
+                                <div class=" bg-transparent">Course Fee - 99$</div>
+                            </div>
+                        </div>
+                        <div class="card shadow p-3 mb-5 bg-body-tertiary rounded border-0"
+                            style="margin: 0px 25px 20px 0px;">
+                            <img src="	https://themewagon.github.io/eduleb/assets/img/course/1.png" class="card-img-top"
+                                alt="...">
+                            <div class="card1-title bg-primary text-center text-white"
+                                style=" height:30px; width: 130px; position: absolute; bottom: 70%; left:-5%; transform: rotate(-90deg); border-radius: 20px;">
+                                <h5>Education</h5>
+                            </div>
+                            <div class="card-body text-center" style="padding: 30px 20px 0px 20px;">
+                                <div class="d-flex" style="gap:5px;display: flex;justify-content: center;">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <p class="card-text" style="padding-top: 20px;">This is a wider card with supporting
+                                    text below as a natural
+                                    lead-in to
+                                    additional content. This content is a little bit longer.</p>
+                                <p class="card-text">
+                                <div class="d-flex"
+                                    style="gap: 10px; display: flex;justify-content: center; padding: 20px 0px 0px 0px;">
+                                    <i class="fa-solid fa-book" style="padding:5px 0px 0px 0px;"></i>
+                                    <p><u>12 Course</u></p>
+                                    <i class="fa-regular fa-clock" style="padding: 5px 0px 0px 0px;"></i>
+                                    <p><u> 2 Hrs 32 Min</u></p>
+                                </div>
+                            </div>
+                            <hr style="color: black;">
+                            <div class="card1-footer text-center"
+                                style="padding: 10px 0px 10px 0px; height: 50px; border-radius: 20px;">
+
+                                <div class=" bg-transparent">Course Fee - 99$</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="card-group">
+                        <div class="card shadow p-3 mb-5 bg-body-tertiary rounded border-0"
+                            style="margin: 0px 25px 20px 0px;">
+                            <img src="	https://themewagon.github.io/eduleb/assets/img/course/1.png" class="card-img-top"
+                                alt="...">
+                            <div class="card1-title bg-primary text-center text-white"
+                                style=" height:30px; width: 130px; position: absolute; bottom: 70%; left:-5%; transform: rotate(-90deg); border-radius: 20px;">
+                                <h5>Education</h5>
+                            </div>
+                            <div class="card-body text-center" style="padding: 30px 20px 0px 20px;">
+                                <div class="d-flex" style="gap:5px;display: flex;justify-content: center;">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <p class="card-text" style="padding-top: 20px;">This is a wider card with supporting
+                                    text below as a natural
+                                    lead-in to
+                                    additional content. This content is a little bit longer.</p>
+                                <p class="card-text">
+                                <div class="d-flex"
+                                    style="gap: 10px; display: flex;justify-content: center; padding: 20px 0px 0px 0px;">
+                                    <i class="fa-solid fa-book" style="padding:5px 0px 0px 0px;"></i>
+                                    <p><u>12 Course</u></p>
+                                    <i class="fa-regular fa-clock" style="padding: 5px 0px 0px 0px;"></i>
+                                    <p><u> 2 Hrs 32 Min</u></p>
+                                </div>
+                            </div>
+                            <hr style="color: black;">
+                            <div class="card1-footer text-center"
+                                style=" padding: 10px 0px 10px 0px; height: 50px; border-radius: 20px;">
+
+                                <div class=" bg-transparent">Course Fee - 99$</div>
+                            </div>
+                        </div>
+                        <div class="card shadow p-3 mb-5 bg-body-tertiary rounded border-0"
+                            style="margin: 0px 25px 20px 0px;">
+                            <img src="	https://themewagon.github.io/eduleb/assets/img/course/1.png" class="card-img-top"
+                                alt="...">
+                            <div class="card1-title bg-primary text-center text-white"
+                                style=" height:30px; width: 130px; position: absolute; bottom: 70%; left:-5%; transform: rotate(-90deg); border-radius: 20px;">
+                                <h5>Education</h5>
+                            </div>
+                            <div class="card-body text-center" style="padding: 30px 20px 0px 20px;">
+                                <div class="d-flex" style="gap:5px;display: flex;justify-content: center;">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <p class="card-text" style="padding-top: 20px;">This is a wider card with supporting
+                                    text below as a natural
+                                    lead-in to
+                                    additional content. This content is a little bit longer.</p>
+                                <p class="card-text">
+                                <div class="d-flex"
+                                    style="gap: 10px; display: flex;justify-content: center; padding: 20px 0px 0px 0px;">
+                                    <i class="fa-solid fa-book" style="padding:5px 0px 0px 0px;"></i>
+                                    <p><u>12 Course</u></p>
+                                    <i class="fa-regular fa-clock" style="padding: 5px 0px 0px 0px;"></i>
+                                    <p><u> 2 Hrs 32 Min</u></p>
+                                </div>
+                            </div>
+                            <hr style="color: black;">
+                            <div class="card1-footer text-center"
+                                style=" padding: 10px 0px 10px 0px; height: 50px; border-radius: 20px;">
+
+                                <div class=" bg-transparent">Course Fee - 99$</div>
+                            </div>
+                        </div>
+                        <div class="card shadow p-3 mb-5 bg-body-tertiary rounded border-0"
+                            style="margin: 0px 25px 20px 0px;">
+                            <img src="	https://themewagon.github.io/eduleb/assets/img/course/1.png" class="card-img-top"
+                                alt="...">
+                            <div class="card1-title bg-primary text-center text-white"
+                                style=" height:30px; width: 130px; position: absolute; bottom: 70%; left:-5%; transform: rotate(-90deg); border-radius: 20px;">
+                                <h5>Education</h5>
+                            </div>
+                            <div class="card-body text-center" style="padding: 30px 20px 0px 20px;">
+                                <div class="d-flex" style="gap:5px;display: flex;justify-content: center;">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <p class="card-text" style="padding-top: 20px;">This is a wider card with supporting
+                                    text below as a natural
+                                    lead-in to
+                                    additional content. This content is a little bit longer.</p>
+                                <p class="card-text">
+                                <div class="d-flex"
+                                    style="gap: 10px; display: flex;justify-content: center; padding: 20px 0px 0px 0px;">
+                                    <i class="fa-solid fa-book" style="padding:5px 0px 0px 0px;"></i>
+                                    <p><u>12 Course</u></p>
+                                    <i class="fa-regular fa-clock" style="padding: 5px 0px 0px 0px;"></i>
+                                    <p><u> 2 Hrs 32 Min</u></p>
+                                </div>
+                            </div>
+                            <hr style="color: black;">
+                            <div class="card1-footer text-center"
+                                style=" padding: 10px 0px 10px 0px; height: 50px; border-radius: 20px;">
+
+                                <div class=" bg-transparent">Course Fee - 99$</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class=" bg-body-secondary footer section-padding">
+
+        <div class="container" style="padding: 50px 0px 50px 0px  ;">
+            <div class="row">
+                <div class="col-lg-3 col-sm-6 col-xs-12">
+                    <div class="single_footer">
+                        <a href="https://themewagon.github.io/eduleb/index.html"><img
+                                src="./Eduleb - Education HTML Template_files/logo.png" alt=""
+                                style="margin: 0px 0px 20px 0px;"></a>
+                        <p style="padding: 0px 5px 30px 5px;">Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit.
+                            Fusce vitae risus nec dui venenatis
+                            dignissim.</p>
+                        <div class="social_profile" style="padding: 10px 0px 20px 0px;">
+                            <div class="d-flex justify-content-around ">
+                                <a class=" icon-box f_facebook shadow-sm p-3 mb-5 bg-body-tertiary rounded"
+                                    href="https://themewagon.github.io/eduleb/#"><i class="fa-solid fa-x"></i></a>
+                                <a class=" icon-box f_twitter shadow-sm p-3 mb-5 bg-body-tertiary rounded"
+                                    href="https://themewagon.github.io/eduleb/#"><i
+                                        class="fa-brands fa-facebook-f"></i></a>
+                                <a class=" icon-box f_instagram shadow-sm p-3 mb-5 bg-body-tertiary rounded"
+                                    href="https://themewagon.github.io/eduleb/#"><i
+                                        class="fa-brands fa-instagram"></i></a>
+                                <a class=" icon-box f_linkedin shadow-sm p-3 mb-5 bg-body-tertiary rounded"
+                                    href="https://themewagon.github.io/eduleb/#"><i
+                                        class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-xs-12">
+                    <div class="single_footer">
+                        <h4>About Eduleb</h4>
+                        <ul>
+                            <li><a href="https://themewagon.github.io/eduleb/#">About us</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Instructor Registration</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Become A Teacher</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">All Instrustors</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Asked Question</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Contact us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-xs-12">
+                    <div class="single_footer">
+                        <h4>Popular Courese</h4>
+                        <ul>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Development</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Arts &amp; design</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Visual Design</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Graphic Design</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Code Inspection</a></li>
+                            <li><a href="https://themewagon.github.io/eduleb/#">Digital Marketing</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-xs-12">
+                    <div class="single_footer">
+                        <h4>Contact Info</h4>
+                        <div class="sf_contact">
+                            <span class="ti-map"></span>
+                            <p>2570 Quadra Street Victoria Road, New York, Canada</p>
+                        </div>
+                        <div class="sf_contact">
+                            <span class="ti-mobile"></span>
+                            <p>+88 457 845 695</p>
+                        </div>
+                        <div class="sf_contact">
+                            <span class="ti-mobile"></span>
+                            <p><a href="tel:+88457845695">Contact Whatsapp</a></p>
+                        </div>
+                        <div class="sf_contact">
+                            <span class="ti-email"></span>
+                            <p>example@yourmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6 col-xs-12">
+                    <div class="single_footer">
+                        <h4>Download App</h4>
+                        <p>Download our app from app store and goole play store.</p>
+                        <a href="https://themewagon.github.io/eduleb/index.html"><img
+                                src="./Eduleb - Education HTML Template_files/google-play.jpg" class="foot_img"
+                                alt=""></a>
+                        <a href="https://themewagon.github.io/eduleb/index.html"><img
+                                src="./Eduleb - Education HTML Template_files/app-store.jpg" class="foot_img"
+                                alt=""></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer_copyright text-center bg-secondary" style=" padding: 20px 0px 8px 0px;">
+        <div class="container">
+            <p>© 2024. All Rights Reserved by <a href="https://bestwpware.com/">Bestwpware</a> • Distributed by <a
+                    href="https://themewagon.com/">ThemeWagon</a></p>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,1088 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        /* navbar*/
+        .custom-navbar {
+            background: #ffffff;
+            padding: 15px 0;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .navbar-brand {
+            color: #556B2F !important;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+            margin: 0 10px;
+            position: relative;
+            transition: .3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #556B2F !important;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0;
+            height: 2px;
+            background: #556B2F;
+            transition: .3s;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .icon-btn {
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 50%;
+            background: #f5f5f5;
+            font-size: 18px;
+            transition: .3s;
+        }
+
+        .icon-btn:hover {
+            background: #556B2F;
+            color: #fff;
+        }
+
+        .notification-badge {
+            position: absolute;
+            top: -5px;
+            right: -2px;
+            width: 18px;
+            height: 18px;
+            background: #dc3545;
+            color: white;
+            border-radius: 50%;
+            font-size: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .category-card {
+            transition: 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-card {
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .img-card {
+
+            object-fit: cover;
+        }
+
+        .img-card:hover {
+
+            transform: scale(1.05);
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+
+
+        .reviews-section {
+            background: #f8f7f2;
+        }
+
+        .review-card {
+            max-width: 700px;
+            margin: auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .review-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #000000;
+        }
+
+        .rating {
+            font-size: 24px;
+        }
+
+        .review-text {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .customer-name {
+            color: #556B2F;
+            font-weight: 700;
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            background-color: #f5f6f300;
+            border-radius: 50%;
+            padding: 20px;
+        }
+
+
+
+        .footer-section {
+            background: #1f2937;
+            color: white;
+            padding: 70px 0 20px;
+        }
+
+        .footer-logo {
+            color: #ffffff;
+            font-size: 34px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .footer-text {
+            color: #d1d5db;
+            line-height: 1.8;
+        }
+
+        .footer-title {
+            color: #ffffff;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #d1d5db;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #84cc16;
+            padding-left: 5px;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            text-decoration: none;
+            margin-right: 10px;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            background: #84cc16;
+            transform: translateY(-5px);
+        }
+
+        .footer-line {
+            border-color: rgba(255, 255, 255, 0.15);
+            margin: 40px 0 20px;
+        }
+
+        .copyright {
+            color: #9ca3af;
+            margin-bottom: 0;
+        }
+
+        .footer-bottom-link {
+            color: #9ca3af;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        .footer-bottom-link:hover {
+            color: #84cc16;
+        }
+
+        .banner-section {
+            background: url(https://img.magnific.com/free-photo/blurry-supermarket-aisles_23-2151945659.jpg?semt=ais_hybrid&w=740&q=80);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+
+        .fa-brands {
+            color: #000000;
+        }
+
+        .fa-brands:hover {
+            color: #000000;
+            transform: scale(1.2);
+        }
+
+        .form-control {
+            border-radius: 10px;
+        }
+
+        .step-icon:hover {
+            transform: scale(1.1);
+
+        }
+
+        .creator-social-icons {
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .img-card:hover+.creator-social-icons,
+        .creator-social-icons:hover {
+            opacity: 1;
+        }
+
+        .product-card .card {
+            overflow: hidden;
+        }
+
+        .product-card .card-body {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: transparent;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            transform: translateY(20px);
+        }
+
+        .product-card .card:hover .card-body {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body style="font-family: sans-serif;">
+
+      <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold fs-3" href="#">
+                MOSC
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+                <i class="bi bi-list fs-2"></i>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="http://127.0.0.1:5501/Project_2/Home_page.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://127.0.0.1:5501/Project_2/shop_page.html">
+                            Shop
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Categories
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://127.0.0.1:5501/Project_2/Creators_page.html">
+                            Creators
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://127.0.0.1:5501/Project_2/About_page.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="http://127.0.0.1:5501/Project_2/Contact_page.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Right Side -->
+                <div class="d-flex align-items-center gap-3">
+
+                    <!-- Search -->
+                    <button class="icon-btn">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                    <!-- Wishlist -->
+                    <button class="icon-btn position-relative">
+                        <i class="bi bi-heart"></i>
+
+                        <span class="notification-badge">
+                            2
+                        </span>
+                    </button>
+
+                    <!-- Cart -->
+                     <a href="http://127.0.0.1:5501/Project_2/Shoping_cart_page.html">
+                    <button class="icon-btn position-relative">
+                        <i class="bi bi-cart3"></i>
+
+                        <span class="notification-badge">
+                            5
+                        </span>
+                    </button>
+                     </a>
+
+                    <!-- Login -->
+                    <a href="#" class="btn btn-success rounded-pill px-4">
+                        Login
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+    <div class="banner-section" style="padding: 50px 0px 200px 100px;">
+
+        <div class="row align-items-center container" style="padding: 100px 0px 0px 50px;">
+
+            <div class="col-lg-6">
+
+                <h1 class="display-4 fw-bold">
+                    Discover Unique Handmade Gifts Crafted by Local Creators
+                </h1>
+
+                <p class="lead mt-3">
+                    Find personalized gifts, resin art, custom photo frames,
+                    candles, chocolates and more.
+                </p>
+
+                <div class="mt-4">
+                    <a href="#" class="btn btn-success btn-lg me-3">
+                        Shop Now
+                    </a>
+
+                    <a href="#" class="btn btn-outline-dark btn-lg">
+                        Become Creator
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 text-center">
+
+                <img src="img1.png" class="img-fluid" style="width:1000px; height:600px;">
+
+            </div>
+
+        </div>
+    </div>
+
+    <div style="padding: 0px 0px 20px 0px; margin-top: -80px;">
+        <div class="container">
+
+
+            <div class="row g-4 ">
+
+                <div class="col-md-3 ">
+                    <div class="card category-card text-center p-4 shadow p-3 mb-5 bg-body-tertiary rounded">
+                        <h3>🕯️</h3>
+                        <h5>Candles</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card category-card text-center p-4 shadow p-3 mb-5 bg-body-tertiary rounded">
+                        <h3>🖼️</h3>
+                        <h5>Photo Frames</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card category-card text-center p-4 shadow p-3 mb-5 bg-body-tertiary rounded">
+                        <h3>🎨</h3>
+                        <h5>Resin Art</h5>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card category-card text-center p-4 shadow p-3 mb-5 bg-body-tertiary rounded">
+                        <h3>🍫</h3>
+                        <h5>Chocolates</h5>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="container">
+        <h2 class="text-center mb-5">
+            Featured Creators
+        </h2>
+        <div class="card-group text-center ">
+            <div class="card shadow p-3 mb-5 bg-body-tertiary rounded border-0" style="margin: 10px 20px 10px 0px;">
+                <img src="https://t4.ftcdn.net/jpg/03/83/25/83/360_F_383258331_D8imaEMl8Q3lf7EKU2Pi78Cn0R7KkW9o.jpg"
+                    alt="..." style="width: 100%; height: 300px;" class="img-card">
+
+                <div class="creator-social-icons"
+                    style="position: absolute;display: flex; flex-direction: column; margin: 167px 0px 0px 0px; font-size: 25px; width: 40px;">
+                    <i class="fa-brands fa-instagram " style="margin: 5px 0px 5px 0px; padding: 5px 5px 5px 5px;"></i>
+
+                    <i class="fa-brands fa-facebook-f" style="margin: 5px 0px 5px 0px; padding: 5px 5px 5px 5px;"></i>
+
+                    <i class="fa-brands fa-linkedin-in" style="margin: 5px 0px 5px 0px; padding: 5px 5px 5px 5px;"></i>
+                </div>
+
+                <div class="card-body">
+                    <h5 class="card-title">Priya's Resin Studio</h5>
+                    <p class="card-text">⭐⭐⭐⭐⭐</p>
+                    <p class="card-text">Ahmedabad</p>
+                    <button class="btn btn-success">
+                        View Shop
+                    </button>
+                </div>
+
+            </div>
+            <div class="card shadow p-3 mb-5 bg-body-tertiary rounded border-0" style="margin: 10px 20px 10px 0px;">
+                <img src="https://img.magnific.com/free-photo/young-handsome-man-wearing-casual-tshirt-blue-background-happy-face-smiling-with-crossed-arms-looking-camera-positive-person_839833-12963.jpg?semt=ais_hybrid&w=740&q=80"
+                    class="card-img-top img-card" alt="..." style="height: 300px;">
+                <div class="creator-social-icons"
+                    style="position: absolute;display: flex; flex-direction: column; margin: 167px 0px 0px 0px; font-size: 25px; width: 40px;">
+                    <i class="fa-brands fa-instagram " style="margin: 5px 0px 5px 0px; padding: 5px 5px 5px 5px;"></i>
+
+                    <i class="fa-brands fa-facebook-f" style="margin: 5px 0px 5px 0px; padding: 5px 5px 5px 5px;"></i>
+
+                    <i class="fa-brands fa-linkedin-in" style="margin: 5px 0px 5px 0px; padding: 5px 5px 5px 5px;"></i>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Priya's Resin Studio</h5>
+                    <p class="card-text">⭐⭐⭐⭐⭐</p>
+                    <p class="card-text">Ahmedabad</p>
+                    <button class="btn btn-success">
+                        View Shop
+                    </button>
+                </div>
+            </div>
+            <div class="card shadow p-3 mb-5 bg-body-tertiary rounded border-0" style="margin: 10px 20px 10px 0px;">
+                <img src="https://t3.ftcdn.net/jpg/02/99/04/20/360_F_299042079_vGBD7wIlSeNl7vOevWHiL93G4koMM967.jpg"
+                    class="card-img-top img-card" alt="..." style="height: 300px;">
+                <div class="creator-social-icons"
+                    style="position: absolute;display: flex; flex-direction: column; margin: 167px 0px 0px 0px; font-size: 25px; width: 40px;">
+                    <i class="fa-brands fa-instagram " style="margin: 5px 0px 5px 0px; padding: 5px 5px 5px 5px;"></i>
+
+                    <i class="fa-brands fa-facebook-f" style="margin: 5px 0px 5px 0px; padding: 5px 5px 5px 5px;"></i>
+
+                    <i class="fa-brands fa-linkedin-in" style="margin: 5px 0px 5px 0px; padding: 5px 5px 5px 5px;"></i>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Priya's Resin Studio</h5>
+                    <p class="card-text">⭐⭐⭐⭐⭐</p>
+                    <p class="card-text">Ahmedabad</p>
+                    <button class="btn btn-success">
+                        View Shop
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div>
+            <h2 class="text-center mb-5">
+                Trending Products
+            </h2>
+        </div>
+        <div class="d-flex justify-content-between ">
+            <div class="col product-card" style="margin: 10px 20px 10px 0px;">
+                <div class="card shadow mb-5 bg-body-tertiary rounded border-0">
+                    <img src="https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3JtMzYyLTAxYS1tb2NrdXAuanBn.jpg"
+                        class="card-img-top img-card" alt="...">
+                    <div class="card-body"
+                        style="background: linear-gradient(to top, rgba(255,255,255,1) 40%, rgba(255,255,255,0)); padding-top: 40px;">
+                        <h5 class="card-title">Card title</h5>
+                        <p>By Priya Studio</p>
+
+                        <h5>₹899</h5>
+                        <p class="card-text">⭐⭐⭐⭐⭐</p>
+                        <button class="btn btn-success">
+                            View Shop
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col product-card" style="margin: 10px 20px 10px 0px;">
+                <div class="card shadow mb-5 bg-body-tertiary rounded border-0">
+                    <img src="https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3JtMzYyLTAxYS1tb2NrdXAuanBn.jpg"
+                        class="card-img-top img-card" alt="...">
+                    <div class="card-body"
+                        style="background: linear-gradient(to top, rgba(255,255,255,1) 40%, rgba(255,255,255,0)); padding-top: 40px;">
+                        <h5 class="card-title">Card title</h5>
+                        <p>By Priya Studio</p>
+
+                        <h5>₹899</h5>
+                        <p class="card-text">⭐⭐⭐⭐⭐</p>
+                        <button class="btn btn-success">
+                            View Shop
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col product-card" style="margin: 10px 20px 10px 0px;">
+                <div class="card shadow mb-5 bg-body-tertiary rounded border-0">
+                    <img src="https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3JtMzYyLTAxYS1tb2NrdXAuanBn.jpg"
+                        class="card-img-top img-card" alt="...">
+                    <div class="card-body"
+                        style="background: linear-gradient(to top, rgba(255,255,255,1) 40%, rgba(255,255,255,0)); padding-top: 40px;">
+                        <h5 class="card-title">Card title</h5>
+                        <p>By Priya Studio</p>
+
+                        <h5>₹899</h5>
+                        <p class="card-text">⭐⭐⭐⭐⭐</p>
+                        <button class="btn btn-success">
+                            View Shop
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col product-card" style="margin: 10px 0px 10px 0px;">
+                <div class="card shadow mb-5 bg-body-tertiary rounded border-0">
+                    <img src="https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3JtMzYyLTAxYS1tb2NrdXAuanBn.jpg"
+                        class="card-img-top img-card" alt="...">
+                    <div class="card-body"
+                        style="background: linear-gradient(to top, rgba(255,255,255,1) 40%, rgba(255,255,255,0)); padding-top: 40px;">
+                        <h5 class="card-title">Card title</h5>
+                        <p>By Priya Studio</p>
+
+                        <h5>₹899</h5>
+                        <p class="card-text">⭐⭐⭐⭐⭐</p>
+                        <button class="btn btn-success">
+                            View Shop
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="bg-body-secondary">
+
+
+        <div class="container" style="padding: 30px 0px 60px 0px;">
+
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">How It Works</h2>
+                <p class="text-muted">
+                    Order personalized handmade products in just a few simple steps.
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+
+                <!-- Step 1 -->
+                <div class="col-lg col-md-4 col-sm-6">
+                    <div class="step-card text-center">
+                        <div class="step-number" style="padding: 0px 0px 10px 0px;">1</div>
+                        <div class="step-icon bg-primary"
+                            style="font-size: 30px; border-radius: 50%; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center; margin: 0 auto;">
+                            🔍</div>
+                        <h5 style="padding: 15px 0px 10px 0px;">Browse Creators</h5>
+                        <p>Explore talented local creators and their unique products.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="col-lg col-md-4 col-sm-6">
+                    <div class="step-card text-center">
+                        <div class="step-number" style="padding: 0px 0px 10px 0px;">2</div>
+                        <div class="step-icon bg-primary"
+                            style="font-size: 30px; border-radius: 50%; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center; margin: 0 auto;">
+                            🎨</div>
+                        <h5 style="padding: 15px 0px 10px 0px;">Customize Your Gift</h5>
+                        <p>Add names, photos, colors, and personal messages.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="col-lg col-md-4 col-sm-6">
+                    <div class="step-card text-center">
+                        <div class="step-number" style="padding: 0px 0px 10px 0px;">3</div>
+                        <div class="step-icon bg-primary"
+                            style="font-size: 30px; border-radius: 50%; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center; margin: 0 auto;">
+                            🛒</div>
+                        <h5 style="padding: 15px 0px 10px 0px;">Place Order</h5>
+                        <p>Confirm your customization and complete payment.</p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="col-lg col-md-4 col-sm-6">
+                    <div class="step-card text-center">
+                        <div class="step-number" style="padding: 0px 0px 10px 0px;">4</div>
+                        <div class="step-icon bg-primary"
+                            style="font-size: 30px; border-radius: 50%; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center; margin: 0 auto;">
+                            🧑‍🎨</div>
+                        <h5 style="padding: 15px 0px 10px 0px;">Creator Crafts It</h5>
+                        <p>Your selected creator carefully makes your order.</p>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="col-lg col-md-4 col-sm-6">
+                    <div class="step-card text-center">
+                        <div class="step-number" style="padding: 0px 0px 10px 0px;">5</div>
+                        <div class="step-icon bg-primary"
+                            style="font-size: 30px; border-radius: 50%; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center; margin: 0 auto;">
+                            📦</div>
+                        <h5 style="padding: 15px 0px 10px 0px;">Receive Product</h5>
+                        <p>Get your handcrafted product delivered to your doorstep.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+    <div class="container" style="padding: 60px 0px 20px 0px;">
+        <div>
+            <h2 class="text-center mb-5">
+                Why Choose MOSC
+            </h2>
+        </div>
+        <div class="d-flex justify-content-between">
+            <div class="col-md-3" style="padding: 10px 20px 10px 0px;">
+
+                <div class="card p-4 text-center">
+
+                    <i class="fas fa-user-check fs-1 text-success" style="display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        margin: 0 auto;"></i>
+
+                    <h5 class="mt-3">Verified Creators</h5>
+
+                    <p>Trusted artisans only</p>
+
+                </div>
+
+            </div>
+            <div class="col-md-3" style="padding: 10px 20px 10px 0px;">
+
+                <div class="card p-4 text-center">
+
+                    <i class="fas fa-users fs-1 text-success" style="display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        margin: 0 auto;"></i>
+
+                    <h5 class="mt-3">Local Community</h5>
+
+
+                    <p>Trusted artisans only</p>
+
+                </div>
+
+            </div>
+            <div class="col-md-3" style="padding: 10px 20px 10px 0px;">
+
+                <div class="card p-4 text-center">
+
+                    <i class="fas fa-lock fs-1 text-success" style="display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        margin: 0 auto;"></i>
+
+                    <h5 class="mt-3">Secure Payments</h5>
+
+
+                    <p>Trusted artisans only</p>
+
+                </div>
+
+            </div>
+            <div class="col-md-3" style="padding: 10px 20px 10px 0px;">
+
+                <div class="card p-4 text-center">
+
+                    <i class="fas fa-paint-brush fs-1 text-success" style="display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        margin: 0 auto;"></i>
+
+                    <h5 class="mt-3">Custom Made</h5>
+
+
+                    <p>Trusted artisans only</p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div class="" style="padding: 40px 0px 40px 0px;">
+        <section class="reviews-section py-5 container">
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Customer Reviews</h2>
+                    <p class="text-muted">
+                        See what our happy customers say about their handmade purchases.
+                    </p>
+                </div>
+
+                <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-inner">
+
+
+                        <div class="carousel-item active">
+
+                            <div class="review-card text-center">
+
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgu7lPw7T7R1PxWkWzHA-r4LWCd5A1sos7qg&s"
+                                    class="review-img mb-3" alt="Customer">
+
+                                <div class="rating mb-3">
+                                    ⭐⭐⭐⭐⭐
+                                </div>
+
+                                <p class="review-text">
+                                    "Amazing handcrafted gift! The quality was excellent
+                                    and the customization was exactly what I wanted."
+                                </p>
+
+                                <h5 class="customer-name">
+                                    Priya Patel
+                                </h5>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="carousel-item">
+
+                            <div class="review-card text-center">
+
+                                <img src="https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA4L2pvYjEwMzQtZWxlbWVudC0wNi0zOTcucG5n"
+                                    class="review-img mb-3" alt="Customer">
+
+                                <div class="rating mb-3">
+                                    ⭐⭐⭐⭐⭐
+                                </div>
+
+                                <p class="review-text">
+                                    "Beautiful resin art piece. Fast delivery and amazing
+                                    customer support from the creator."
+                                </p>
+
+                                <h5 class="customer-name">
+                                    Rahul Shah
+                                </h5>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="carousel-item">
+
+                            <div class="review-card text-center">
+
+                                <img src="https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA4L2pvYjExMjAtZWxlbWVudC0xOS5wbmc.png"
+                                    class="review-img mb-3" alt="Customer">
+
+                                <div class="rating mb-3">
+                                    ⭐⭐⭐⭐⭐
+                                </div>
+
+                                <p class="review-text">
+                                    "Perfect personalized chocolate gift box.
+                                    My family loved it!"
+                                </p>
+
+                                <h5 class="customer-name">
+                                    Neha Mehta
+                                </h5>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel"
+                        data-bs-slide="prev">
+
+                        <span class="carousel-control-prev-icon"></span>
+
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel"
+                        data-bs-slide="next">
+
+                        <span class="carousel-control-next-icon"></span>
+
+                    </button>
+
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <div>
+
+
+        <section class="creator-section py-5">
+            <div class="container">
+
+                <div class="creator-box text-center">
+
+                    <span class="creator-badge">
+                        Join Our Creator Community
+                    </span>
+
+                    <h2 class="creator-title mt-4">
+                        Turn Your Creativity Into Income
+                    </h2>
+
+                    <p class="creator-text">
+                        Sell your handmade products, showcase your talent,
+                        connect with customers, and grow your business on MOSC.
+                    </p>
+
+                    <a href="#" class="btn creator-btn mt-3">
+                        Become a Creator
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+    </div>
+
+    <div>
+
+
+        <footer class="footer-section">
+
+            <div class="container">
+
+                <div class="row gy-4">
+
+
+
+                    <div class="col-lg-4 col-md-6">
+
+                        <h2 class="footer-logo">
+                            MOSC
+                        </h2>
+
+                        <p class="footer-text">
+                            Marketplace Of Something Creative. Discover unique handmade
+                            gifts, personalized products, and talented local creators
+                            all in one place.
+                        </p>
+
+                        <div class="social-icons">
+
+                            <a href="#">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="col-lg-2 col-md-6">
+
+                        <h5 class="footer-title">
+                            Company
+                        </h5>
+
+                        <ul class="footer-links">
+
+                            <li><a href="#">About</a></li>
+
+                            <li><a href="#">Blog</a></li>
+
+                            <li><a href="#">Careers</a></li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <h5 class="footer-title">
+                            Support
+                        </h5>
+
+                        <ul class="footer-links">
+
+                            <li><a href="#">Help Center</a></li>
+
+                            <li><a href="#">Contact</a></li>
+
+                            <li><a href="#">FAQs</a></li>
+
+                        </ul>
+
+                    </div>
+
+
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <h5 class="footer-title">
+                            Legal
+                        </h5>
+
+                        <ul class="footer-links">
+
+                            <li><a href="#">Privacy Policy</a></li>
+
+                            <li><a href="#">Terms & Conditions</a></li>
+
+                            <li><a href="#">Refund Policy</a></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <hr class="footer-line">
+
+                <div class="row align-items-center">
+
+                    <div class="col-md-6">
+
+                        <p class="copyright">
+                            © 2026 MOSC. All Rights Reserved.
+                        </p>
+
+                    </div>
+
+                    <div class="col-md-6 text-md-end">
+
+                        <a href="#" class="footer-bottom-link">
+                            Privacy
+                        </a>
+
+                        <a href="#" class="footer-bottom-link">
+                            Terms
+                        </a>
+
+                        <a href="#" class="footer-bottom-link">
+                            Cookies
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </footer>
+
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
